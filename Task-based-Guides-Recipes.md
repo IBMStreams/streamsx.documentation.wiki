@@ -1,0 +1,31 @@
+# Title
+
+## Introduction
+
+* A brief summary of what this article is about and what we are trying to achieve
+
+## Skills Level 
+
+* Expected skills level - what does the reader need to know to understand this article.
+* If the user does not have the required skills, where should they go to learn more.
+
+## Requirements
+
+* What does the reader need?  
+* Any software to install?  Where do they get the software?
+* What toolkits do they need?  Where do they get the toolkit?  How to set it up?
+
+## Steps 
+
+* Major steps to complete the task
+* Details about each step
+* Keep the steps to the point and concise
+* Make sure there are validation at the end of each step ... so the user knows that they have completed the steps successfully.  i.e. what should the user see at the end of each major step?
+
+## Additional Resources / What's Next?
+
+* List of resources to help user learn more about the task?
+* What can they do next?
+
+
+
