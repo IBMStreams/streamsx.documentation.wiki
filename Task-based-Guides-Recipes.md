@@ -4,7 +4,7 @@
 
 * A brief summary of what this article is about and what we are trying to achieve
 
-## Skills Level 
+## Skill Level 
 
 * Expected skills level - what does the reader need to know to understand this article.
 * If the user does not have the required skills, where should they go to learn more.
