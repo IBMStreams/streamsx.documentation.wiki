@@ -15,6 +15,12 @@
 * Any software to install?  Where do they get the software?
 * What toolkits do they need?  Where do they get the toolkit?  How to set it up?
 
+## Information to collect (optional)
+
+* Discuss any information to collect
+* For example, if the user is connecting to bluemix, what credentials info they need to collect and how to collect it?
+* For talking to Kafka, what information they need from Kafka configuration and how to collect it?
+
 ## Steps 
 
 * Major steps to complete the task
@@ -26,6 +32,5 @@
 
 * List of resources to help user learn more about the task?
 * What can they do next?
-
 
 
