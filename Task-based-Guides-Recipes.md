@@ -1,8 +1,11 @@
+When writing guide or article about how to perform a specific task, it is helpful to do a bit of planning before you actually start writing. Have clearly in mind the objective of the article and what you are trying to teach the user or demonstrate.  What pain points does this task address? Who would be interested in learning this information? Once you have that clearly in mind, you can prepare an outline for your article based on the recipe below.
+
+
 # Title
 
 ## Introduction
 
-* A brief summary of what this article is about and what we are trying to achieve
+* A brief summary of what this article is about and what we are trying to achieve.  If there is a pain point or problem that the article solves, mention this and show how the task you are describing helps to solve it.
 
 ## Skill Level 
 
@@ -18,12 +21,11 @@
 ## Information to collect (optional)
 
 * Discuss any information to collect
-* For example, if the user is connecting to bluemix, what credentials info they need to collect and how to collect it?
+* For example, if the user is connecting to Bluemix, what credentials info they need to collect and how to collect it?
 * For talking to Kafka, what information they need from Kafka configuration and how to collect it?
 
 ## Steps 
 
-* Before you start writing, have clearly in mind the objective of the article and what you are trying to teach the user or demonstrate.
 * Outline major steps to complete the task, 
 * Discuss details about each step
    * Keep the steps to the point and concise
