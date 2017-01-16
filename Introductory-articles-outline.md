@@ -10,9 +10,9 @@ Bit more detail in the tool. How does it work, without going into too much detai
 **Avoid discussing interesting, but unnecessary details about the component.**
 
 **Get started**
--Show how to get set up (install/config)
--A couple of simple examples of usage and common configuration options
--Common troubleshooting (what errors might they run into?)
+* Show how to get set up (install/config)
+* A couple of simple examples of usage and common configuration options
+* Common troubleshooting (what errors might they run into?)
 
 **What next to do**
 Link to any other content (Articles, Knowledge center) that dive deeper.
