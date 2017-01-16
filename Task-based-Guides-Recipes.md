@@ -6,6 +6,7 @@ When writing a guide or article about how to perform a specific task, it is help
 ## Introduction
 
 * A brief summary of what this article is about and what we are trying to achieve.  If there is a pain point or problem that the article solves, mention this and show how the task you are describing helps to solve it.
+If there is another tool or way to do this, explain _why_ they would use this option.
 
 ## Skill Level 
 
