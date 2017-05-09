@@ -1,5 +1,7 @@
 When announcing a new feature or component, here's a rough outline of what is needed.  This is similar to the [task based guide recipe](https://github.com/IBMStreams/streamsx.documentation/wiki/Task-based-Guides-Recipes) but the focus of these articles is different.  Instead of a detailed step by step, it is more a high level introduction.
 
+A general thing to keep in mind when writing is, "If I was a developer trying to find this article, what keywords would I be using to search for it? Are those keywords highlighted early in the article?"
+
 **Problem statement**: General, user-focused statement(s) describing the problem or need that the new toolkit or component addresses and the benefit they gain from using it.  What will this article talk about?
 
 **Prerequisites: (optional)**
