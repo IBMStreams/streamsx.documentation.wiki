@@ -1,5 +1,5 @@
 When writing a guide or article about how to perform a specific task, it is helpful to do a bit of planning before you actually start writing. Have clearly in mind the objective of the article and what you are trying to teach the user or demonstrate.  What pain points does this task address? Who would be interested in learning this information? Once you have that clearly in mind, you can prepare an outline for your article based on the recipe below.
-
+Another thing to keep in mind when writing is, "If I was a developer trying to find this article, what keywords would I be using to search for it? Are those keywords highlighted early in the article?"
 
 # Title
 
