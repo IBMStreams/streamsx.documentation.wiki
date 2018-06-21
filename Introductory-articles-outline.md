@@ -14,7 +14,12 @@ A general thing to keep in mind when writing is:
 If there is any background information they need to understand this article, mention it here and provide links. What do they need in order to run this tool? How do they get it?
 
 ## Overview
-Bit more detail in the tool. How does it work, without going into too much detail? E.g "This tool provides a set of REST endpoints to allow you to ...".  If there are other alternatives, or similar solutions or tooling, mention these and help the user see when they would use this new tool instead of the existing component.  Help them choose.  Mention its features and the problems they solve.  
+Bit more detail in the tool. Organize your article around the following points:
+* What does a reader need to know about this feature?
+* What are the key takeaways?
+* How does it work, without going into too much detail? E.g "This tool provides a set of REST endpoints to allow you to ...".  
+* If there are other alternatives, or similar solutions or tooling, mention these and help the user see when they would use this new tool instead of the existing component.  Help them choose.  Mention its features and the problems they solve.  
+
 **Avoid discussing interesting, but unnecessary details about the component.**
 
 ## Get started
