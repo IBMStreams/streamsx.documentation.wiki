@@ -8,7 +8,8 @@ Some questions to help you identify the key information to highlight:
    * Are those keywords highlighted early in the article?
 * Is there a real-world problem or user story around which you can frame the article? 
 * What are the key points they need to know? E.g. They must use the X operator with parameters a,b, and c. 
-Once you have these clearly in mind, create an outline/table of contents. This helps you organize the flow of the article and makes sure it is logical.
+
+Once you have these key ideas clearly in mind, create an outline/table of contents. This helps you organize the flow of the article and makes sure it is logical.
 
 Sample outline is below.
 
