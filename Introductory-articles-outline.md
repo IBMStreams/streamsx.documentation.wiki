@@ -4,6 +4,18 @@ A general thing to keep in mind when writing is:
 * If I were a developer trying to find this article, what keywords would I be using to search for it? 
   * Are those keywords highlighted early in the article?
 
+
+# Before you Start Writing
+> Writing the table of contents was probably the hardest part of the writing process, but it was (now that I look back) the most important part. I knew what I wanted to cover in the book (in a very general sense), but I didn't know exactly how and where each topic would fit. 
+>  -- Susan J. Fowler, [How I wrote my first technical book](https://www.susanjfowler.com/blog/2016/10/5/how-i-wrote-my-first-technical-book).
+
+The point is, knowing what you will write and how it should flow is the first step to useful, easy to follow content. 
+
+So please, put together a table of contents **first**. Your article might be short enough to not include it after all, but it is an indispensable way to organize your thoughts and make the writing process seamless.
+
+The section below outlines things that you should cover, but the outline and table of contents is key.
+
+ 
 ## General outline
 **Problem statement**: General, user-focused statement(s) describing the problem or need that the new toolkit or component addresses and the benefit they gain from using it.  E.g. 
 * Preventing data loss in streaming applications is crucial for many industries.  Streams has introduced a new consistent regions feature to guarantee that all data is processed at least once. In this article, I will discuss this feature, how it works, and how to use it.
