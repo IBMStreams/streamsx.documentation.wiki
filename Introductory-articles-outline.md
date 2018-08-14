@@ -13,11 +13,16 @@ The point is, knowing what you will write and how it should flow is the first st
 
 So please, put together a table of contents **first**. Your article might be short enough to not include it after all, but it is an indispensable way to organize your thoughts and make the writing process seamless.
 
-The section below outlines things that you should cover, but the outline and table of contents is key.
+Examples:
+* https://developer.ibm.com/streamsdev/docs/streams-quick-start-guide/
+* https://developer.ibm.com/streamsdev/2018/01/12/calculate-moving-averages-real-time-data-streams-designer/
+* https://developer.ibm.com/streamsdev/docs/common-patterns-tracking-moving-objects-streams-part-2-geofencing/
+
+The section below outlines things that you should cover, but your outline and table of contents are important to flush out first.
 
  
 ## General outline
-**Problem statement**: General, user-focused statement(s) describing the problem or need that the new toolkit or component addresses and the benefit they gain from using it.  E.g. 
+**Problem statement**: General, user-focused statement(s) describing the problem or need that the new toolkit or component addresses and the benefit they gain from using it.  e.g. 
 * Preventing data loss in streaming applications is crucial for many industries.  Streams has introduced a new consistent regions feature to guarantee that all data is processed at least once. In this article, I will discuss this feature, how it works, and how to use it.
 * If you are a Streams developer using toolkit A to compute XYZ, you might want to do DEF.  Previously this wasn't possible but now you can with the new ...
 
