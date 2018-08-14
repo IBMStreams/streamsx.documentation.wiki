@@ -5,21 +5,6 @@ A general thing to keep in mind when writing is:
   * Are those keywords highlighted early in the article?
 
 
-# Before you Start Writing
-> Writing the table of contents was probably the hardest part of the writing process, but it was (now that I look back) the most important part. I knew what I wanted to cover in the book (in a very general sense), but I didn't know exactly how and where each topic would fit. 
->  -- Susan J. Fowler, [How I wrote my first technical book](https://www.susanjfowler.com/blog/2016/10/5/how-i-wrote-my-first-technical-book).
-
-The point is, knowing what you will write and how it should flow is the first step to useful, easy to follow content. 
-
-So please, put together a table of contents **first**. Your article might be short enough to not include it after all, but it is an indispensable way to organize your thoughts and make the writing process seamless.
-
-Examples:
-* https://developer.ibm.com/streamsdev/docs/streams-quick-start-guide/
-* https://developer.ibm.com/streamsdev/2018/01/12/calculate-moving-averages-real-time-data-streams-designer/
-* https://developer.ibm.com/streamsdev/docs/common-patterns-tracking-moving-objects-streams-part-2-geofencing/
-
-The section below outlines things that you should cover, but your outline and table of contents are important to flush out first.
-
  
 ## General outline
 **Problem statement**: General, user-focused statement(s) describing the problem or need that the new toolkit or component addresses and the benefit they gain from using it.  e.g. 
