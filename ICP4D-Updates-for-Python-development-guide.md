@@ -1,0 +1,27 @@
+Developing IBM Streams Applications with Python (Versions 1.6+)
+
+Proposed additions in bold
+
+IBM Streams Python Support	
+
+1. Installing Python APIs
+2. Developing for the IBM Streaming Analytics service
+	- 2.x **Developing for ICP4Data**
+3. Developing with an IBM Streams installation
+4. Common Streams operations
+    - **4.1 Connecting to known data sources** 
+	 **Link to, or show snippets for, kafka, COS, event store, avro, inet endpoints,e.t.c**
+	- **4.x Aggregation**
+	     - **Creating a window using `last()`**
+	     - **Simple aggregation using `Window.aggregate`**
+	     - **Using Aggregate from streamsx.standard**
+	- **4.x Connecting to Watson Machine learning/IoT**
+        - **4.x Using views**
+	     - **Using views in a notebook**
+5. API features: ~User-defined parallelism~ **Improving performance**
+	- **UDP (`parallel` fns)**
+	- **Reduce latency using `low_latency`**
+	- **Using `isolate`**
+	- **resource tags?**
+   - **5.1 API features: Fault tolerance (consistent regions)**
+6.0 The Python REST API
