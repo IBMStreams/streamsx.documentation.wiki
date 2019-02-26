@@ -10,7 +10,7 @@ IBM Streams Python Support
 3. Developing with an IBM Streams installation
 4. Common Streams operations
     - **4.1 Connecting to known data sources** 
-	 **Link to, or show snippets for, kafka, COS, event store, avro, inet endpoints,e.t.c**
+	   -  **Link to, or show snippets for, kafka, COS, event store, avro, inet endpoints,e.t.c**
 	- **4.x Aggregation**
 	     - **Creating a window using `last()`**
 	     - **Simple aggregation using `Window.aggregate`**
