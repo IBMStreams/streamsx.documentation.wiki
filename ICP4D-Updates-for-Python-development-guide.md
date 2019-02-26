@@ -24,4 +24,4 @@ IBM Streams Python Support
 	- **Using `isolate`**
 	- **resource tags?**
    - **5.1 API features: Fault tolerance (consistent regions)**
-6.0 The Python REST API
+6. The Python REST API
