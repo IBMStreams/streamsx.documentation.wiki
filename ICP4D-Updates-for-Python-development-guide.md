@@ -12,7 +12,7 @@ IBM Streams Python Support
     - **4.1 Connecting to known data sources** 
 	   -  **Link to, or show snippets for, kafka, COS, event store, avro, inet endpoints,e.t.c**
 	- **4.x Aggregation**
-	     - **Creating a window using `last()`**
+	     - **Creating a window using `last()` or `batch()`**
 	     - **Simple aggregation using `Window.aggregate`**
 	     - **Using Aggregate from streamsx.standard**
 	- **4.x Connecting to Watson Machine learning/IoT**
