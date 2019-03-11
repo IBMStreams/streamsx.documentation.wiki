@@ -13,11 +13,13 @@ IBM Streams Python Support
 	   -  **Link to, or show snippets for, kafka, COS, event store, avro, inet endpoints,e.t.c**
 	- **4.x Aggregation**
 	     - **Creating a window using `last()` or `batch()`**
-	     - **Simple aggregation using `Window.aggregate`**
+	     - **Simple aggregation using `Window.aggregate`** (use pandas)
 	     - **Using Aggregate from streamsx.standard**
 	- **4.x Connecting to Watson Machine learning/IoT**
         - **4.x Using views**
 	     - **Using views in a notebook**
+        - **4.x Scoring a model in Python**
+        - **4.x Saving credentials in app configs** - a best practice to make code reusable
 5. API features: ~User-defined parallelism~ **Improving performance**
 	- **UDP (`parallel` fns)**
 	- **Reduce latency using `low_latency`**
@@ -25,3 +27,5 @@ IBM Streams Python Support
 	- **resource tags?**
    - **5.1 API features: Fault tolerance (consistent regions)**
 6. The Python REST API
+7. **Using SPL Operators in Python**
+8. **Metrics/Logging**
