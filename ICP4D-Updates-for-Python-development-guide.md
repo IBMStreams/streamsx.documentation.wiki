@@ -6,11 +6,10 @@ IBM Streams Python Support
 
 1. Installing Python APIs
 2. Developing for the IBM Streaming Analytics service
-	- 2.x **Developing for ICP4Data**
+	- ~**Developing for ICP4Data**~
 3. Developing with an IBM Streams installation
 4. Common Streams operations
-    - **4.1 Connecting to known data sources** 
-	   -  **Link to, or show snippets for, kafka, COS, event store, avro, inet endpoints,e.t.c**
+    - ~**4.1 Connecting to known data sources**~ 
 	- **4.x Aggregation**
 	     - **Creating a window using `last()` or `batch()`**
 	     - **Simple aggregation using `Window.aggregate`** (use pandas)
