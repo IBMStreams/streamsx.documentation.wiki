@@ -11,8 +11,8 @@ IBM Streams Python Support
 4. Common Streams operations
     - ~**4.1 Connecting to known data sources**~ 
     - **4.x Aggregation**
-	   - **Creating a window using `last()` or `batch()`**
-	   - **Simple aggregation using `Window.aggregate`** (use pandas)
+	   - ~~**Creating a window using `last()` or `batch()`**~~
+	   - ~~**Simple aggregation using `Window.aggregate`** (use pandas)~~
 	   - **Using Aggregate from streamsx.standard**
     - **4.x Connecting to Watson Machine learning/IoT**
     - **4.x Using views**
