@@ -14,7 +14,7 @@ IBM Streams Python Support
 	   - ~~**Creating a window using `last()` or `batch()`**~~
 	   - ~~**Simple aggregation using `Window.aggregate`** (use pandas)~~
 	   - **Using Aggregate from streamsx.standard**
-           - Partitioned windows (Added 09/2019) 
+           - ~~Partitioned windows~~
     - **4.x Connecting to Watson Machine learning/IoT**
     - **4.x Using views**
 	   - **Using views in a notebook**
