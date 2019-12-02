@@ -13,11 +13,11 @@ IBM Streams Python Support
     - **4.x Aggregation**
 	   - ~~**Creating a window using `last()` or `batch()`**~~
 	   - ~~**Simple aggregation using `Window.aggregate`** (use pandas)~~
-	   - **Using Aggregate from streamsx.standard**
            - ~~Partitioned windows~~
+	   - **Using Aggregate from streamsx.standard**
     - **4.x Connecting to Watson Machine learning/IoT**
-    - **4.x Using views**
-	   - **Using views in a notebook**
+    - ~~**4.x Using views**~~
+	   - ~~**Using views in a notebook**~~
     - **4.x Scoring a model in Python**
     - **4.x Saving credentials in app configs** - a best practice to make code reusable
 5. API features: ~User-defined parallelism~ **Improving performance**
