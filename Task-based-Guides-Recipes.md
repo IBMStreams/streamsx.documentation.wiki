@@ -1,12 +1,14 @@
 When writing a guide or article about how to perform a specific task, it is essential to do a bit of planning before you actually start writing. This will speed up writing time and improve the quality of the finished article.
 
 # Preparing to write
-Have clearly in mind the objective of the article and what you are trying to teach the user or demonstrate.  
+
 Some questions to help you identify the key information to highlight:
 * What pain points does this task address? Who would be interested in learning this information?
+
 * If I was a developer trying to find this article, what keywords would I be using to search for it? 
    * Are those keywords highlighted early in the article?
-* Is there a real-world problem or user story around which you can frame the article? 
+* Is there a real-world problem or user story around which you can frame the article?
+
 * What are the key points they need to know? E.g. They must use the X operator with parameters a,b, and c. 
 
 Once you have these key ideas clearly in mind, create an outline/table of contents. This helps you organize the flow of the article and makes sure it is logical.
@@ -17,7 +19,7 @@ Once you have these key ideas clearly in mind, create an outline/table of conten
 
 The point is, knowing what you will write and how it should flow is the first step to useful, easy to follow content. 
 
-So please, put together a table of contents **first**. Your article might be short enough to not include it after all, but it is an indispensable way to organize your thoughts and make the writing process seamless.
+So please, put together a table of contents **first**. It is an indispensable way to organize your thoughts and make the writing process seamless.
 
 Examples:
 * https://developer.ibm.com/streamsdev/docs/streams-quick-start-guide/
@@ -29,8 +31,8 @@ Sample outline is below.
 
 ## Introduction
 
-* A brief summary of what this article is about and what we are trying to achieve.  If there is a pain point or problem that the article solves, mention this and show how the task you are describing helps to solve it. Is there a real-world use case that you could mention?
-If there is another tool or way to do this, explain _why_ they would use this option.
+* A brief summary of what this article is about and what we are trying to achieve.  If there is a pain point or problem that the article solves, mention this and show how the task you are describing helps to solve it. 
+If there is another tool or way to do this, explain _why_ they would use this option and not the other.
 
 ## Skill Level 
 
