@@ -14,12 +14,7 @@ Some questions to help you identify the key information to highlight:
 Once you have these key ideas clearly in mind, create an outline/table of contents. This helps you organize the flow of the article and makes sure it is logical.
 
 # Before you Start Writing
-> Writing the table of contents was probably the hardest part of the writing process, but it was (now that I look back) the most important part. I knew what I wanted to cover in the book (in a very general sense), but I didn't know exactly how and where each topic would fit. 
->  -- Susan J. Fowler, [How I wrote my first technical book](https://www.susanjfowler.com/blog/2016/10/5/how-i-wrote-my-first-technical-book).
-
-The point is, knowing what you will write and how it should flow is the first step to useful, easy to follow content. 
-
-So please, put together a table of contents **first**. It is an indispensable way to organize your thoughts and make the writing process seamless.
+Put together a table of contents **first**. It is an indispensable way to organize your thoughts and improve the writing process.
 
 Examples:
 * https://developer.ibm.com/streamsdev/docs/streams-quick-start-guide/
@@ -36,20 +31,17 @@ If there is another tool or way to do this, explain _why_ they would use this op
 
 ## Skill Level 
 
-* Expected skills level - what does the reader need to know to understand this article.
+* Expected skills level - what does the reader need to know to understand this article?
 * If the user does not have the required skills, where should they go to learn more? 
 
-## Requirements
+## Requirements/Information to collect 
 
-* What does the reader need?  
-* Any software to install?  Where do they get the software?
+* Any software to install?  Where do they get the software? Which version?
 * What toolkits do they need?  Where do they get the toolkit?  How to set it up?
 
-## Information to collect 
+Discuss any information to collect:
 
-Discuss any information to collect
-* For example, if the user is connecting to IBM Cloud, what credentials info they need to collect and how to collect it?
-* For  Kafka, what information they need from Kafka configuration and how to collect it?
+* E.g. If the user is connecting to Event Streams in IBM Cloud, what credentials info they need to collect and how to collect it?
 
 ## Steps 
 
