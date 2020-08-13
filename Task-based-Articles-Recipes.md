@@ -1,4 +1,4 @@
-When writing a guide or article about how to perform a specific task, it is essential to do a bit of planning before you actually start writing. This will speed up writing time and improve the quality of the finished article.
+When writing a guide or article about how to perform a specific task, here are some tips to speed up writing time and improve the quality of the finished article.
 
 # Preparing to write
 
@@ -11,18 +11,27 @@ Some questions to help you identify the key information to highlight:
 
 * What are the key points they need to know? E.g. They must use the X operator with parameters a,b, and c. 
 
-Once you have these key ideas clearly in mind, create an outline/table of contents. This helps you organize the flow of the article and makes sure it is logical.
-
 # Before you Start Writing
-Put together a table of contents **first**. It is an indispensable way to organize your thoughts and improve the writing process.
+If the article has a long list of instructions, put together a table of contents first to organize the flow of the instructions.
 
 Examples:
 * https://developer.ibm.com/streamsdev/docs/streams-quick-start-guide/
 * https://developer.ibm.com/streamsdev/2018/01/12/calculate-moving-averages-real-time-data-streams-designer/
 * https://developer.ibm.com/streamsdev/docs/common-patterns-tracking-moving-objects-streams-part-2-geofencing/
 
+You can create links to sections in the doc using the anchor tag, e.g:
+
+```
+- [step 1](#step1)
+- [step 2](#step2)
+...
+<a id="step1">
+<h2>Step 1</h2>
+```
+
 The section below outlines things that you should cover, but your outline and table of contents are important to flush out first.
-Sample outline is below.
+
+# Sample outline
 
 ## Introduction
 
