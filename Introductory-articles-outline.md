@@ -1,4 +1,4 @@
-When announcing a new feature or component, here's a rough outline of what is needed.  This is similar to the [task based guide recipe](https://github.com/IBMStreams/streamsx.documentation/wiki/Task-based-Guides-Recipes) but the focus of these articles is to give an overview of a new feature and not a step by step how-to.  
+When announcing a new feature or component, here's a rough outline of what is needed.  The focus of these articles is to give an overview of a new feature and not a step by step how-to.  
 
 
 A general thing to keep in mind when writing is:
