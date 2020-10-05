@@ -7,14 +7,14 @@ A general thing to keep in mind when writing is:
 
 
  
-## General outline
+# General outline
 **Problem statement**: General, user-focused statement(s) describing the problem or need that the new toolkit or component addresses and the benefit they gain from using it.  e.g. 
 * Preventing data loss in streaming applications is crucial for many industries.  Streams has introduced a new consistent regions feature to guarantee that all data is processed at least once. In this article, I will discuss this feature, how it works, and how to use it.
 * If you are a Streams developer using toolkit A to compute XYZ, you might want to do DEF.  Previously this wasn't possible but now you can with the new ...
 
 
 ## Prerequisites: (optional)
-If there is any background information they need to understand this article, mention it here and provide links. What do they need in order to run this tool? How do they get it?
+If there is any background information they need to understand this article, mention it here and provide links. 
 
 ## Overview
 Bit more detail in the tool. Organize your article around the following points:
