@@ -16,8 +16,8 @@ IBM Streams Python Support
            - ~~Partitioned windows~~
 	   - **Using Aggregate from streamsx.standard**
     - **4.x Connecting to Watson Machine learning/IoT**
-    - **4.x New `filter` option for splitting streams in matching and non-matching streams**
-    - **4.x New `split` function for splitting streams**
+    - **4.x ~~New `filter` option for splitting streams in matching and non-matching streams**~~
+    - **4.x ~~New `split` function for splitting streams**~~
     - **4.x Data model - namedtuples vs streams schema etc**
     - ~~**4.x Using views**~~
 	   - ~~**Using views in a notebook**~~
@@ -30,6 +30,6 @@ IBM Streams Python Support
 	- **resource tags?**
    - **5.1 API features: Fault tolerance (consistent regions)**
 6. The Python REST API
-   - **connect to CP4D examples**
+   - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
 8. **Metrics/Logging**
