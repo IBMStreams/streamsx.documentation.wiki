@@ -32,7 +32,8 @@
 7. **Using SPL Operators in Python**
    - **Using Aggregate, Functor, Deduplicate etc. from streamsx.standard**
 8. **AI - CP4D services**
-   - **Connecting to Watson Machine learning/IoT**
+   - **Connecting to Watson Machine learning**
+   - **Connecting to Speech to Text Gateway**
    - **Scoring a model in Python**
 9. **Improving performance**
    - **Reduce latency using `low_latency`**
