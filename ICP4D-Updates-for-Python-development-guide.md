@@ -23,7 +23,6 @@
     - **4.x Data model - namedtuples vs streams schema etc**
     - ~~**4.x Using views**~~
 	   - ~~**Using views in a notebook**~~
-
 5. API features: ~~**Scalablity, fault tolerance**~~
     - ~~**UDP (`parallel` fns)**~~
     - ~~**Fault tolerance (consistent regions)**~~
