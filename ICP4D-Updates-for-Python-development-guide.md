@@ -16,8 +16,8 @@
     - ~**4.1 Connecting to known data sources**~ 
     - **4.x Aggregation**
 	   - ~~**Creating a window using `last()` or `batch()`**~~
-	   - ~~**Simple aggregation using `Window.aggregate`** (use pandas)~~
-           - ~~Partitioned windows~~
+	   - ~~**Simple aggregation using `Window.aggregate` (use pandas)**~~
+           - ~~**Partitioned windows**~~
     - **4.x Connecting to Watson Machine learning/IoT**
     - ~~**4.x New `filter` option for splitting streams in matching and non-matching streams**~~
     - ~~**4.x New `split` function for splitting streams**~~
@@ -26,9 +26,9 @@
 	   - ~~**Using views in a notebook**~~
     - **4.x Scoring a model in Python**
     - **4.x Saving credentials in app configs** - a best practice to make code reusable
-5. API features: ~~**Scalablity, fault tolerance~~** 
+5. API features: ~~**Scalablity, fault tolerance**~~
     - ~~**UDP (`parallel` fns)**~~
-    - ~~**Fault tolerance (consistent regions)~~**
+    - ~~**Fault tolerance (consistent regions)**~~
 6. The Python REST API
    - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
