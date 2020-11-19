@@ -27,8 +27,8 @@
     - **4.x Scoring a model in Python**
     - **4.x Saving credentials in app configs** - a best practice to make code reusable
 5. API features: ~~**Scalablity, fault tolerance~~** 
-	- ~~**UDP (`parallel` fns)**~~
-   - ~~**5.1 API features: Fault tolerance (consistent regions)~~**
+    - ~~**UDP (`parallel` fns)**~~
+    - ~~**Fault tolerance (consistent regions)~~**
 6. The Python REST API
    - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
