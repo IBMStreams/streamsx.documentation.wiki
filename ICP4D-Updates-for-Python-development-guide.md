@@ -33,8 +33,8 @@
    - **Using Aggregate, Functor, Deduplicate etc. from streamsx.standard**
    - **Invoke SPL operators: reference Streams-SPLToolkitsTutorial.ipynb from sample.starter_notebooks**
 8. **AI - CP4D services**
-   - **Connecting to Watson Machine learning**
-   - **Connecting to Speech to Text Gateway**
+   - **Connecting to Watson Machine learning (streamsx.wml)**
+   - **Connecting to Speech to Text Gateway (streamsx.sttgateway)**
    - **Scoring a model in Python**
 9. **Improving performance**
    - **Reduce latency using `low_latency`**
