@@ -14,7 +14,7 @@
 3. Developing with an IBM Streams installation
 4. Common Streams operations
     - ~**4.1 Connecting to known data sources**~ 
-    - **4.x Aggregation**
+    - ~**4.x Aggregation**~
 	   - ~~**Creating a window using `last()` or `batch()`**~~
 	   - ~~**Simple aggregation using `Window.aggregate` (use pandas)**~~
            - ~~**Partitioned windows**~~
