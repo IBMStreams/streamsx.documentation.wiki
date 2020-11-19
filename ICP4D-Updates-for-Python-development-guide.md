@@ -19,8 +19,8 @@
 	   - ~~**Simple aggregation using `Window.aggregate`** (use pandas)~~
            - ~~Partitioned windows~~
     - **4.x Connecting to Watson Machine learning/IoT**
-    - **4.x ~~**New `filter` option for splitting streams in matching and non-matching streams**~~
-    - **4.x ~~**New `split` function for splitting streams**~~
+    - ~~**4.x New `filter` option for splitting streams in matching and non-matching streams**~~
+    - ~~**4.x New `split` function for splitting streams**~~
     - **4.x Data model - namedtuples vs streams schema etc**
     - ~~**4.x Using views**~~
 	   - ~~**Using views in a notebook**~~
