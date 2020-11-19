@@ -2,7 +2,7 @@ Developing IBM Streams Applications with Python (Versions 1.6+)
 
 **Proposed additions in bold**
 
-~~**done**~~
+*Completed additions in* ~~**strikethrough**~~
 
 IBM Streams Python Support	
 
