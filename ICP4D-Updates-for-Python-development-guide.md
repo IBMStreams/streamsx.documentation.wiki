@@ -2,11 +2,13 @@ Developing IBM Streams Applications with Python (Versions 1.6+)
 
 **Proposed additions in bold**
 
+~~**done**~~
+
 IBM Streams Python Support	
 
 1. Installing Python APIs
 2. Developing for the IBM Streaming Analytics service
-	- ~**Developing for ICP4Data**~
+	- ~~**Developing for ICP4Data**~~
 3. Developing with an IBM Streams installation
 4. Common Streams operations
     - ~**4.1 Connecting to known data sources**~ 
