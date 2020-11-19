@@ -32,9 +32,9 @@
 6. The Python REST API
    - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
-	   - **Using Aggregate, Functor, Deduplicate etc. from streamsx.standard**
+   - **Using Aggregate, Functor, Deduplicate etc. from streamsx.standard**
 8. **Metrics/Logging**
 9. **Improving performance**
-	- **Reduce latency using `low_latency`**
-	- **Using `isolate`**
-	- **resource tags?**
+   - **Reduce latency using `low_latency`**
+   - **Using `isolate`**
+   - **resource tags?**
