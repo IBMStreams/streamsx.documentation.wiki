@@ -18,13 +18,11 @@
 	   - ~~**Creating a window using `last()` or `batch()`**~~
 	   - ~~**Simple aggregation using `Window.aggregate` (use pandas)**~~
            - ~~**Partitioned windows**~~
-    - **4.x Connecting to Watson Machine learning/IoT**
     - ~~**4.x New `filter` option for splitting streams in matching and non-matching streams**~~
     - ~~**4.x New `split` function for splitting streams**~~
     - **4.x Data model - namedtuples vs streams schema etc**
     - ~~**4.x Using views**~~
 	   - ~~**Using views in a notebook**~~
-    - **4.x Scoring a model in Python**
     - **4.x Saving credentials in app configs** - a best practice to make code reusable
 5. API features: ~~**Scalablity, fault tolerance**~~
     - ~~**UDP (`parallel` fns)**~~
@@ -33,8 +31,11 @@
    - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
    - **Using Aggregate, Functor, Deduplicate etc. from streamsx.standard**
-8. **Metrics/Logging**
+8. **AI - CP4D services**
+   - **Connecting to Watson Machine learning/IoT**
+   - **Scoring a model in Python**
 9. **Improving performance**
    - **Reduce latency using `low_latency`**
    - **Using `isolate`**
    - **resource tags?**
+10. **Metrics/Logging**
