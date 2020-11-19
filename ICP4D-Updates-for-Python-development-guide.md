@@ -23,13 +23,14 @@ IBM Streams Python Support
 	   - ~~**Using views in a notebook**~~
     - **4.x Scoring a model in Python**
     - **4.x Saving credentials in app configs** - a best practice to make code reusable
-5. API features: ~User-defined parallelism~ **Improving performance**
+5. API features: ~~**Scalablity, fault tolerance~~** 
 	- ~~**UDP (`parallel` fns)**~~
-	- **Reduce latency using `low_latency`**
-	- **Using `isolate`**
-	- **resource tags?**
-   - ~~**5.1 API features: Fault tolerance (consistent regions)**~~
+   - ~~**5.1 API features: Fault tolerance (consistent regions)~~**
 6. The Python REST API
    - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
 8. **Metrics/Logging**
+9. **Improving performance**
+	- **Reduce latency using `low_latency`**
+	- **Using `isolate`**
+	- **resource tags?**
