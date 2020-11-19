@@ -31,6 +31,7 @@
    - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
    - **Using Aggregate, Functor, Deduplicate etc. from streamsx.standard**
+   - **Invoke SPL operators: reference Streams-SPLToolkitsTutorial.ipynb from sample.starter_notebooks**
 8. **AI - CP4D services**
    - **Connecting to Watson Machine learning**
    - **Connecting to Speech to Text Gateway**
