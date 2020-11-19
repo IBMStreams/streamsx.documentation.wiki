@@ -23,7 +23,7 @@
     - **4.x Data model - namedtuples vs streams schema etc**
     - ~~**4.x Using views**~~
 	   - ~~**Using views in a notebook**~~
-    - **4.x Saving credentials in app configs** - a best practice to make code reusable
+
 5. API features: ~~**Scalablity, fault tolerance**~~
     - ~~**UDP (`parallel` fns)**~~
     - ~~**Fault tolerance (consistent regions)**~~
@@ -36,8 +36,9 @@
    - **Connecting to Watson Machine learning (streamsx.wml)**
    - **Connecting to Speech to Text Gateway (streamsx.sttgateway)**
    - **Scoring a model in Python**
-9. **Improving performance**
+9. **Improving performance - best practice**
    - **Reduce latency using `low_latency`**
    - **Using `isolate`**
    - **resource tags?**
+   - **Saving credentials in app configs** - a best practice to make code reusable
 10. **Metrics/Logging**
