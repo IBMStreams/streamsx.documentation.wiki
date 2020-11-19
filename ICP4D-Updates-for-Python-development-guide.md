@@ -1,10 +1,12 @@
-Developing IBM Streams Applications with Python (Versions 1.6+)
+## Developing IBM Streams Applications with Python (Versions 1.6+)
+
 
 *Proposed additions in* **bold**
 
 *Completed additions in* ~~**strikethrough**~~
 
-IBM Streams Python Support	
+
+### IBM Streams Python Support	
 
 1. Installing Python APIs
 2. Developing for the IBM Streaming Analytics service
