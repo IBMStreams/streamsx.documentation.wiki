@@ -18,7 +18,6 @@
 	   - ~~**Creating a window using `last()` or `batch()`**~~
 	   - ~~**Simple aggregation using `Window.aggregate`** (use pandas)~~
            - ~~Partitioned windows~~
-	   - **Using Aggregate from streamsx.standard**
     - **4.x Connecting to Watson Machine learning/IoT**
     - **4.x ~~**New `filter` option for splitting streams in matching and non-matching streams**~~
     - **4.x ~~**New `split` function for splitting streams**~~
@@ -33,6 +32,7 @@
 6. The Python REST API
    - ~~**connect to CP4D examples**~~
 7. **Using SPL Operators in Python**
+	   - **Using Aggregate, Functor, Deduplicate etc. from streamsx.standard**
 8. **Metrics/Logging**
 9. **Improving performance**
 	- **Reduce latency using `low_latency`**
